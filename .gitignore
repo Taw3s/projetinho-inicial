@@ -1,0 +1,12 @@
+# Dependências e build (Node / TypeScript)
+node_modules/
+dist/
+
+# Logs e arquivos de sistema
+*.log
+.DS_Store
+Thumbs.db
+
+# Ambiente local
+.env
+.env.local
